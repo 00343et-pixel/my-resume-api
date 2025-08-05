@@ -1,0 +1,27 @@
+{
+  "name": "吳國宏",
+  "title": "後端工程師 Backend Developer",
+  "summary": "我熱愛後端開發，熟悉 Python 與 FastAPI，正在持續學習並實作實際應用。",
+  "skills": ["Python", "FastAPI", "SQL", "Git", "Linux"],
+  "experience": [],
+  "education": [
+    {
+      "institution": "你的學校名稱",
+      "degree": "學位（如 資訊工程學士）",
+      "start_date": "2019-09",
+      "end_date": "2023-06"
+    }
+  ],
+  "projects": [
+    {
+      "name": "線上履歷網站 API",
+      "description": "使用 FastAPI 製作履歷 API，提供 JSON 資料與簡易網頁展示，可部署於 Render。",
+      "link": "https://github.com/你的帳號/resume-api"
+    }
+  ],
+  "contact": {
+    "email": "youremail@example.com",
+    "github": "https://github.com/你的帳號",
+    "linkedin": "https://linkedin.com/in/你的帳號"
+  }
+}
