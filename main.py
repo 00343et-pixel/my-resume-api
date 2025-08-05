@@ -13,6 +13,16 @@ app.mount("/static", StaticFiles(directory="."), name="static")
 def read_root():
     return {"message": "歡迎來到我的履歷 API"}
 
+# 讀取履歷 JSON 並提供 API
+@app.get("/resume")
+def get_resume():
+    try:
+        with open("resume.json", "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data
+    except FileNotFoundError:
+        raise HTTPException(status_code=404, detail="resume.json not found")
+
 @app.get("/api/resume")
 def get_resume():
     try:
